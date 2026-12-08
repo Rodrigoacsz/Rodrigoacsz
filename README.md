@@ -4,7 +4,7 @@
 
 Meu nome é Rodrigo Alves de Carvalho Souza, tenho 19 anos e sou natural do Distrito Federal. Atualmente, curso Engenharia de Software na UNICEPLAC e estou no terceiro semestre da graduação. Busco minha primeira oportunidade profissional na área de tecnologia, com o objetivo de desenvolver minhas habilidades, adquirir experiência e contribuir com novos projetos. Sou apaixonado por tecnologia e gosto de compartilhar meus conhecimentos e projetos por meio de plataformas como GitHub e LinkedIn, buscando sempre aprender e evoluir profissionalmente.
 
-  ## 
+---
  
 <div>  
  <a href="https://instagram.com/rodrigoacsz" target="_blank"><img 
