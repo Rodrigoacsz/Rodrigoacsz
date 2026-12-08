@@ -1,16 +1,35 @@
-## Hi there 👋
+# 👨‍💻 Rodrigo Carvalho
 
-<!--
-**Rodrigoacsz/Rodrigoacsz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**`Software Engineer`**
 
-Here are some ideas to get you started:
+Meu nome é Rodrigo Alves de Carvalho Souza, tenho 19 anos e sou natural do Distrito Federal. Atualmente, curso Engenharia de Software na UNICEPLAC e estou no terceiro semestre da graduação. Busco minha primeira oportunidade profissional na área de tecnologia, com o objetivo de desenvolver minhas habilidades, adquirir experiência e contribuir com novos projetos. Sou apaixonado por tecnologia e gosto de compartilhar meus conhecimentos e projetos por meio de plataformas como GitHub e LinkedIn, buscando sempre aprender e evoluir profissionalmente.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  ## 
+ 
+<div> 
+  <a href = "mailto:rodrigoalvesdecarvalho21@gmail.com"><img 
+  src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" 
+  target="_blank"></a>
+  <a href="https://www.linkedin.com/in/rodrigoacsz/" 
+  target="_blank"><img 
+  src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" 
+  target="_blank"></a> 
+
+
+</div>
+
+---
+
+### 🤖 Linguagens e Tecnologias
+
+<img
+    align="left"
+    alt="C++"
+    title="C++"
+    width="40px"
+    style="padding-right: 10px,"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" 
+/>
+
+<br/>
+<br/>
